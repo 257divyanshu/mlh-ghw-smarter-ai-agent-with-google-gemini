@@ -13,9 +13,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/257divyanshu/mlh-ghw-smarter-ai-agent-with-google-gemini/issues"
   },
-  "homepage": "https://github.com/257divyanshu/mlh-ghw-smarter-ai-agent-with-google-gemini#readme"
+  "homepage": "https://github.com/257divyanshu/mlh-ghw-smarter-ai-agent-with-google-gemini#readme",
+  "dependencies": {
+    "@google/genai": "^2.18.0",
+    "dotenv": "^17.4.2"
+  }
 }
